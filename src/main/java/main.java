@@ -8,22 +8,22 @@ public class main {
         tv tv3 = new tv();
 
         // Asignar valores a tv1
-        tv1.marca = "Samsung";
-        tv1.pulgada = 55;
+        tv1.marca = "TCL";
+        tv1.pulgada = 65;
         tv1.encendido = false;
-        tv1.volumen = 20;
+        tv1.volumen = 34;
 
         // Asignar valores a tv2
-        tv2.marca = "LG";
-        tv2.pulgada = 65;
+        tv2.marca = "Samsung";
+        tv2.pulgada = 75;
         tv2.encendido = false;
-        tv2.volumen = 15;
+        tv2.volumen = 60;
 
         // Asignar valores a tv3
-        tv3.marca = "TCL";
-        tv3.pulgada = 50;
+        tv3.marca = "LG";
+        tv3.pulgada = 55;
         tv3.encendido = false;
-        tv3.volumen = 40;
+        tv3.volumen = 78;
 
         // Invocar métodos de tv1
         System.out.println("=== TV 1 ===");
